@@ -1,5 +1,6 @@
 import './App.css'
 import { CarCard } from './components/CarCard'
+import { LoanCalculator } from './components/LoanCalculator'
 import { cars } from './data/cars'
 
 function App() {
@@ -21,6 +22,8 @@ function App() {
             <CarCard key={car.id} car={car} />
           ))}
         </div>
+
+        <LoanCalculator cars={cars} />
       </main>
     </>
   )

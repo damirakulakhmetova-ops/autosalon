@@ -83,3 +83,31 @@ body { margin: 0; }
   font-size: .8rem;
 }
 .card__price { margin: 0; font-size: 1.25rem; font-weight: 700; }
+
+.loan {
+  margin: 28px 0 8px;
+  padding: 18px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.loan h2 { margin: 0 0 14px; font-size: 1.25rem; }
+.loan__field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; font-size: .9rem; color: var(--muted); }
+.loan__field select { padding: 8px; border: 1px solid var(--border); border-radius: 8px; font: inherit; color: var(--text); background: var(--surface); }
+.loan__field input[type='range'] { accent-color: var(--accent); }
+.loan__terms { display: flex; flex-wrap: wrap; gap: 6px; }
+.loan__terms button {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.loan__terms button.is-active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.loan__result { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.loan__result div { padding: 12px; border-radius: 10px; background: var(--bg); }
+.loan__result span { display: block; color: var(--muted); font-size: .8rem; }
+.loan__result strong { font-size: 1.15rem; }
+.loan__note { margin: 10px 0 0; color: var(--muted); font-size: .8rem; }
